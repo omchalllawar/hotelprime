@@ -1,0 +1,6 @@
+{
+  "name": "HotelPrime",
+  "description": "Luxury Stays. Smarter Management. Full-stack hotel management system with public booking website and seven role-based operational portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
